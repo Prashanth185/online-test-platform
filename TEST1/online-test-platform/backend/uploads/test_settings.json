@@ -1,0 +1,7 @@
+{
+  "durationMinutes": 90,
+  "questionLimit": 60,
+  "strictMode": true,
+  "recordVideo": true,
+  "warningLimit": 10
+}
